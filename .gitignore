@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.kiro/
+# course handouts (not part of the project)
+AMES and PDS Project requirements.docx
+Mini Project Group Topics (1).pdf
+readmeprojectguidelines.md

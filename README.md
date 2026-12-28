@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # University Examination Result Analysis
 
 Statistical analysis of student exam results for the Programming for Data Science (PDS) and AMES mini project. The project covers data understanding, descriptive statistics, visualizations, probability and Bayes' theorem, inferential statistics, linear algebra and PCA, and insight generation.
@@ -61,3 +62,7 @@ python make_pdf.py
 ## Requirements
 
 Python 3.10 or newer. Packages are listed in `requirements.txt`.
+=======
+# UniversityAnalysisPes
+University Examination Result Analysis project
+>>>>>>> e6a65cfeb5b366f26ef2748ae10f70c128a6d491
